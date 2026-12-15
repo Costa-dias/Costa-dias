@@ -26,11 +26,11 @@
 |---|---|---|
 | [Assistente de TI — apresentação técnica](https://github.com/Costa-dias/projeto-web-ti-apresentacao) | Gestão de OS, pendências, recorrências e conhecimento técnico para suporte | React, TypeScript, Node.js, Google Sheets, OAuth e Gemini opcional |
 | [FraudLens](https://github.com/Costa-dias/FraudLens) | Avaliação de sinais de risco em URLs e extração local de QR Codes | React, TypeScript, Python/FastAPI, Safe Browsing e VirusTotal |
-| [Radar de Golpes — HUB](https://github.com/Costa-dias/radar-de-golpes-hub) | Educação digital, categorias de golpes, quizzes e alertas editoriais | React, TypeScript e Cloudflare Workers |
+| [Radar de Golpes — HUB](https://radar-de-golpes-hub.xadoondias.workers.dev/) | Educação digital, categorias de golpes, quizzes e alertas editoriais | React, TypeScript e Cloudflare Workers |
 | [TurnoExtra](https://github.com/Costa-dias/TurnoExtra) | Organização de plantões/serviços, recebimentos parciais, cobranças e backups | React, TypeScript, IndexedDB e Web Crypto |
 | [Dashboard Finanças](https://github.com/Costa-dias/Dashboard-Financas) | Controle realizado versus previsto, contas, transferências e importação revisada do TurnoExtra | React, TypeScript, armazenamento local e backup protegido |
 | [Honey Bee](https://github.com/Costa-dias/honey-bee-catalogo) | Catálogo de cestas, administração de produtos/estoque e orçamento pelo WhatsApp | React, TypeScript e Supabase |
-| [Vitrine Imobiliária](https://github.com/Costa-dias/corretor-imoveis) | Vitrine demonstrativa de imóveis e painel administrativo | React, Vite, Python/FastAPI e Supabase |
+| [Vitrine Imobiliária](https://github.com/Costa-dias/Corretor-de-imoveis-vitrine) | Vitrine demonstrativa de imóveis e painel administrativo | React, Vite, Python/FastAPI e Supabase |
 | [Portfólio](https://github.com/Costa-dias/Portofolio) | Apresentação profissional, estudos de caso e demonstrações | React, TypeScript, Vite e Tailwind CSS |
 
 ## Como trabalho
